@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Lisbela e o Prisioneiro - Interativo</title>
+</head>
+<body>
+  <main>
+    <!-- Passo 0 - Leléu chega na cidade -->
+    <div class="passo ativo" id="passo-0">
+      <img src="img/leleu-chegando.png" alt="Leléu chega na cidade com seu charuto" />
+      <p>
+        Leléu, o malandro cheio de ginga, chega na cidade do sertão com seu charuto na mão e o sorriso no rosto. Acabou de sair da cadeia e já quer botar pra quebrar, mas o coração está curioso por Lisbela, a moça mais bonita da praça.
+      </p>
+      <button class="btn-proximo" data-proximo="1">Ir logo atrás de Lisbela</button>
+      <button class="btn-proximo" data-proximo="2">Dar uma volta pela praça pra sentir o clima</button>
+    </div>
+
+    <!-- Passo 1 - Leléu encontra Lisbela -->
+    <div class="passo" id="passo-1">
+      <p>
+        No mercado, Leléu avista Lisbela. Ela é um encanto, com seus olhos brilhantes e jeito de menina esperta. Ele sente o coração bater forte e decide se aproximar com seu jeito malandro.
+      </p>
+      <button class="btn-proximo" data-proximo="3">Chegar chegando, com um papo atrevido</button>
+      <button class="btn-proximo" data-proximo="4">Ser mais manso e conversar com respeito</button>
+    </div>
+
+    <!-- Passo 2 - Leléu observa a cidade -->
+    <div class="passo" id="passo-2">
+      <p>
+        Leléu resolve se misturar no povo, observando o vai e vem da cidade. Quer entender onde Lisbela aparece, como se mexe, pra depois fazer sua jogada.
+      </p>
+      <button class="btn-proximo" data-proximo="5">Seguir Lisbela com cuidado</button>
+      <button class="btn-proximo" data-proximo="6">Ir ao bar esperar a hora certa</button>
+    </div>
+
+    <!-- Passo 3 - Papo atrevido -->
+    <div class="passo" id="passo-3">
+      <p>
+        Com aquele sorriso maroto, Leléu se aproxima e diz:
+        <em>“Ô moça, seu sorriso é que nem luz de estrela, ilumina meu caminho.”</em>
+        Lisbela se espanta, mas sorri com um brilho no olhar.
+      </p>
+      <button class="btn-proximo" data-proximo="7">Convidar para um passeio no final da tarde</button>
+      <button class="btn-proximo" data-proximo="8">Esperar ela falar alguma coisa antes de continuar</button>
+    </div>
+
+    <!-- Passo 4 - Papo educado -->
+    <div class="passo" id="passo-4">
+      <p>
+        Leléu decide ir devagar e diz:
+        <em>“Boa tarde, Lisbela. Ouvi falar muito de você e queria conhecer melhor essa moça que alegra a praça.”</em>
+        Ela responde com um sorriso tímido, se sentindo confortável.
+      </p>
+      <button class="btn-proximo" data-proximo="7">Convidar para um passeio no final da tarde</button>
+      <button class="btn-proximo" data-proximo="8">Deixar a conversa rolar e ver onde dá</button>
+    </div>
+
+    <!-- Passo 5 - Seguir Lisbela discretamente -->
+    <div class="passo" id="passo-5">
+      <p>
+        Leléu vai na moita, seguindo Lisbela pela cidade, curioso pra saber tudo sobre ela antes de se revelar.
+      </p>
+      <button class="btn-proximo" data-proximo="7">Chegar junto e puxar papo</button>
+      <button class="btn-proximo" data-proximo="8">Continuar na dele, esperando o momento certo</button>
+    </div>
+
+    <!-- Passo 6 - Esperar no bar -->
+    <div class="passo" id="passo-6">
+      <p>
+        Leléu senta no bar, observando o movimento da cidade e torcendo pra Lisbela passar por ali. A espera é cheia de ansiedade e esperança.
+      </p>
+      <button class="btn-proximo" data-proximo="7">Chamar Lisbela pra sair do bar</button>
+      <button class="btn-proximo" data-proximo="8">Esperar Lisbela se aproximar</button>
+    </div>
+
+    <!-- Passo 7 - Convidar para passeio -->
+    <div class="passo" id="passo-7">
+      <p>
+        Com aquela voz firme, Leléu convida Lisbela para um passeio pela cidade, sob o céu do sertão. Ela aceita, o coração batendo forte de emoção.
+      </p>
+      <button class="btn-proximo" data-proximo="9">Ir para o passeio</button>
+    </div>
+
+    <!-- Passo 8 - Esperar a reação -->
+    <div class="passo" id="passo-8">
+      <p>
+        Lisbela sorri tímida, mas deixa claro que está interessada. Leléu espera o momento certo pra fazer o convite.
+      </p>
+      <button class="btn-proximo" data-proximo="9">Fazer o convite para o passeio</button>
+    </div>
+
+    <!-- Passo 9 - Final -->
+    <div class="passo" id="passo-9">
+      <p>
+        O passeio acontece e é mágico. Entre risadas, confidências e olhares, Lisbela e Leléu começam a escrever sua própria história de amor no sertão. Fim.
+      </p>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
